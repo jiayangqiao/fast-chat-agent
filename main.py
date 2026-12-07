@@ -1,0 +1,1 @@
+from src.apps.app_qw import AppQWapp_qw = AppQW(application_name='企微新签',               port=18868,               workers=1,               model_name='Chatrhino-81B')app_qw.run()

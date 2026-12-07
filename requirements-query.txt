@@ -1,0 +1,3 @@
+-r requirements.txt
+tiktoken==0.8.0
+# The example uses an OpenAI-compatible embedding endpoint and an existing Vearch space.

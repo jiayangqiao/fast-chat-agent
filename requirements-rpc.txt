@@ -1,0 +1,7 @@
+-r requirements.txt
+grpcio==1.59.2
+grpcio-tools==1.59.2
+grpcio-reflection==1.59.2
+protobuf==4.25.3
+# grpcio-tools 1.59 imports pkg_resources; keep a setuptools release that still provides it.
+setuptools<81

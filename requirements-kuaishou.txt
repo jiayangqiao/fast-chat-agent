@@ -1,0 +1,3 @@
+-r requirements-rpc.txt
+# Install from your approved private Python package index; no index is embedded.
+infra-framework==1.17.18
